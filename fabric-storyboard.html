@@ -1,4 +1,4 @@
-<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>เสื้อแบบนี้เหมาะผ้าแบบไหน — FILEAI (v7 ภาพนำ)</title><link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;800&display=swap" rel="stylesheet"><style>*{box-sizing:border-box}body{font-family:'Sarabun','Noto Sans Thai',sans-serif;font-size:19px;line-height:1.55;color:#22201a;background:#fdfcf8;max-width:760px;margin:0 auto;padding:16px 14px 56px}
+<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>เสื้อแบบนี้เหมาะผ้าแบบไหน — FILEAI (v8 ภาพคู่บท)</title><link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;800&display=swap" rel="stylesheet"><style>*{box-sizing:border-box}body{font-family:'Sarabun','Noto Sans Thai',sans-serif;font-size:19px;line-height:1.55;color:#22201a;background:#fdfcf8;max-width:760px;margin:0 auto;padding:16px 14px 56px}
 img{display:block;width:100%}figure{margin:0}.eyebrow{font-size:15px;font-weight:800;letter-spacing:.04em;color:#6b6350;margin:0 0 8px}
 .hero-img{border-radius:16px;aspect-ratio:3/2;object-fit:cover;border:1.5px solid #ddd6c2}
 h1{font-size:38px;line-height:1.25;margin:16px 0 12px;font-weight:800}
@@ -28,38 +28,318 @@ details p{font-size:18px;line-height:1.65}
 table{border-collapse:collapse;width:100%;font-size:16px;margin:12px 0 20px}
 th,td{border:1px solid #ddd6c2;padding:8px;vertical-align:top;text-align:left;line-height:1.5}
 th{background:#f3efe2}
+.shotcard{scroll-margin-top:12px}
+.shot-img{border-radius:12px;border:1px solid #e7e0cd}
+.second-img{margin-top:10px}.second-img img{border-radius:12px;border:1px solid #e7e0cd}
+.src-cap{font-family:ui-monospace,Consolas,monospace;font-size:13px;color:#6b6350;margin-top:8px;line-height:1.5;word-break:break-all}
+.shot-head{font-size:26px;font-weight:800;margin:14px 0 4px;line-height:1.3}
+.narr{font-size:25px;font-weight:600;line-height:1.75;margin:6px 0 14px}
+.narr-none{color:#6b6350;font-style:italic;font-size:21px}
+.onscreen{border-left:5px solid #22201a;background:#f7f3e8;border-radius:0 10px 10px 0;padding:10px 14px;margin:0 0 14px}
+.onscreen p{margin:4px 0 0;font-size:19px;font-weight:600;line-height:1.6}
+.mini-label{font-size:14px;font-weight:800;letter-spacing:.05em;color:#6b6350}
+.tipbox{border:2px solid #3d6b12;background:#f2f8e8;border-radius:12px;padding:12px 14px;margin-top:4px}
+.tipbox p{margin:8px 0 2px;font-size:19px;line-height:1.6}
+.tip-label{display:inline-block;background:#3d6b12;color:#fff;font-weight:800;font-size:16px;border-radius:8px;padding:4px 10px;line-height:1.3}
+.status-row{display:inline-flex;flex-wrap:wrap;gap:6px;margin-left:6px;vertical-align:middle}
+.status-chip{display:inline-block;font-size:14px;font-weight:800;border:1.5px solid #22201a;border-radius:999px;padding:3px 9px;background:#fff;line-height:1.35}
+.mock-note{font-size:15px;color:#4a4232;margin-top:6px;line-height:1.5}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tag-chip{font-size:16px;font-weight:800;border:2px solid #22201a;border-radius:999px;padding:6px 12px;background:#22201a;color:#fff;text-decoration:none;line-height:1.3}
+.shootcard{scroll-margin-top:12px}
+.refwrap{position:relative}
+.refwrap img{border-radius:12px;border:1px solid #e7e0cd}
+.ref-badge{position:absolute;top:10px;left:10px;background:#22201a;color:#fff;font-size:15px;font-weight:800;border-radius:8px;padding:6px 10px;line-height:1.35;max-width:88%}
+.chip-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 2px}
+.bigchip{display:inline-block;font-size:21px;font-weight:800;border-radius:10px;padding:7px 14px;line-height:1.25;color:#fff;background:#22201a}
+.bigchip.must{background:#b3261e}.bigchip.should{background:#8a6d00}.bigchip.noshoot{background:#3d6b12}
+.code-chip{font-size:19px;font-weight:800;border:2px solid #22201a;border-radius:8px;padding:4px 9px;background:#fff;line-height:1.3}
+.supp-note{font-size:16px;font-weight:800;color:#b3261e}
+.shootcard h3,.group-h{font-size:24px;font-weight:800;line-height:1.4;margin:10px 0 10px}
+.shootcard p{font-size:19px;line-height:1.65;margin:8px 0}
+.warn-box{border:1.5px solid #ddd6c2;background:#fdfcf8;border-radius:10px;padding:10px 12px}
+.shot-links a{font-weight:800}
+.group-h{margin-top:30px}
+.noshoot-card table{font-size:15px}
+.nosh-summary{font-size:17px;line-height:1.6}
+a{color:#22201a}
 @media (max-width:420px){h1{font-size:34px}.pair-title,.cta-title{font-size:31px}}</style></head><body>
-<!-- v7 visual-first -->
+<!-- v8 paired visual brief -->
 <p class="eyebrow">FILEAI · เสื้อพิมพ์ลายสั่งทำ</p>
 <img class="hero-img" src="fabimg/hero.jpg" alt="คอลลาจเสื้อกีฬา โปโล และยูนิฟอร์ม 6 แบบ" fetchpriority="high">
 <h1>เสื้อแบบนี้<br>เหมาะผ้าแบบไหน</h1>
 <div class="chips"><span class="chip">กีฬาทุกชนิด + อีสปอร์ต</span><span class="chip">ยูนิฟอร์มสั่งได้</span><span class="chip">เลือกคอ + ผ้าเอง</span></div>
+<section id="shots">
+<h2>ภาพคู่บทพากย์ 19 ช็อต</h2>
+<p class="sub">รูปช็อตต่อรูป — เลขช็อต+เวลา · บทพากย์เต็ม · ข้อความบนจอ · คำแนะนำสั้นใต้ภาพทุกใบ</p>
+<article class="card shotcard" id="shot-1">
+<figure><img class="shot-img" src="fabimg/s01.jpg" alt="ช็อต 1 คอลลาจเสื้อทีม" loading="lazy"><figcaption class="src-cap">ที่มา: 281169\ฟุตเทจ\C0858.MP4 (2.0–5.5s) · 3D no arms_0.jpg #20 · 3D แขนยาว.jpg #22 · C0856.MP4 · กลุ่ม A (ครอปตัดตารางไซส์)</figcaption></figure>
+<div class="shot-head">ช็อต 1 · 0:00–0:07</div>
+<p class="narr">“หลายคนคิดว่า FILEAI ทำแค่เสื้อบอลครับ จริง ๆ เราทำเสื้อกีฬาพิมพ์ลายทุกชนิด รวมถึงอีสปอร์ต และทำยูนิฟอร์มด้วยครับ”</p>
+<div class="onscreen"><span class="mini-label">ข้อความบนจอ</span><p>FILEAI ไม่ได้ทำแค่เสื้อบอล<br>รับทำเสื้อกีฬาทุกชนิด · ยูนิฟอร์ม<br>เลือกผ้า &amp; ออกแบบได้อิสระ</p></div>
+<div class="tipbox"><span class="tip-label">คำแนะนำ</span><span class="status-row"><span class="status-chip">ภาพทดแทนทรงทั่วไป — ไม่ระบุชื่อชนิด</span></span><p>ดันซูมเข้าคอลลาจ 6 ช่องช้า ๆ ใส่โลโก้ FILEAI มุมขวาบน ห้ามใส่ชื่อชนิดกีฬารายช่อง เพราะบางช่องเป็นภาพทรงทั่วไปทดแทน (ถ้าได้ข้อเสนอถ่ายเพิ่ม M1 จะเปลี่ยนเป็นคนใส่จริงสลับลายมุมเดิม)</p><div class="mock-note">ไฟล์ทดแทน: mockup #20 บาส · #22 ตกปลา · กลุ่ม A (3D + SIZE)</div></div>
+<div class="tag-row"><a class="tag-chip" href="#must-m1">เสนอถ่ายเพิ่ม M1</a><a class="tag-chip" href="#should-s1">เสนอถ่ายเพิ่ม S1</a><a class="tag-chip" href="#should-s4">เสนอถ่ายเพิ่ม S4</a></div>
+</article>
+<article class="card shotcard" id="shot-2">
+<figure><img class="shot-img" src="fabimg/s02.jpg" alt="ช็อต 2 ผ้า 4 ชนิดวางเทียบ" loading="lazy"><figcaption class="src-cap">ที่มา: 281169\ฟุตเทจ\C0806.MP4 (2.0–5.5s) · บอร์ด C1</figcaption></figure>
+<div class="shot-head">ช็อต 2 · 0:07–0:11</div>
+<p class="narr">“กีฬาแทบทุกชนิด รวมถึงอีสปอร์ต เลือกคอเสื้อกับผ้าเองได้อิสระครับ”</p>
+<div class="onscreen"><span class="mini-label">ข้อความบนจอ</span><p>FILEAI รับทำเสื้อพิมพ์ลายครบทุกงาน<br>01 เสื้อกีฬาทุกชนิด<br>02 ยูนิฟอร์ม: โปโล · คอกลม<br>เลือกคอเสื้อ + ผ้าได้</p></div>
+<div class="tipbox"><span class="tip-label">คำแนะนำ</span><span class="status-row"><span class="status-chip">ภาพจริง</span><span class="status-chip">กราฟิกบอร์ด — สร้างตอนตัดต่อ</span></span><p>ทำพื้นหลังผ้า 4 ผืนมืดลง 60% ขึ้นบอร์ด C1 หัวข้อรวมอย่างเดียว ซ่อนซับช่วงบอร์ด อ่านแค่ "01 เสื้อกีฬาทุกชนิด / 02 ยูนิฟอร์ม" ก็พอ</p></div>
+<div class="tag-row"><a class="tag-chip" href="#should-s2">เสนอถ่ายเพิ่ม S2</a></div>
+</article>
+<article class="card shotcard" id="shot-3">
+<figure><img class="shot-img" src="fabimg/s03.jpg" alt="ช็อต 3 ผ้าเม็ดข้าวสารหมุนจีบ" loading="lazy"><figcaption class="src-cap">ที่มา: 281169\ฟุตเทจ\C0803.MP4 (3.0–7.0s)</figcaption></figure>
+<div class="shot-head">ช็อต 3 · 0:11–0:15</div>
+<p class="narr">“กลุ่มบอล บาส แล้วก็ทีมค่ายมวย แนะนำผ้าเม็ดข้าวสารครับ”</p>
+<div class="onscreen"><span class="mini-label">ข้อความบนจอ</span><p>01 เสื้อกีฬาทุกชนิด · บอล / บาส / ทีมค่ายมวย<br>แนวทางแนะนำ ผ้าเม็ดข้าวสาร</p></div>
+<div class="tipbox"><span class="tip-label">คำแนะนำ</span><span class="status-row"><span class="status-chip">ภาพจริง</span></span><p>ตัด Whip Left เข้าผ้าเม็ดข้าวสารหมุนจีบสโลว์ 0.5x ให้เห็นลายชัดก่อนพากย์จบ อย่าเร่งหมุนจนลายเบลอ</p></div>
+<div class="tag-row"><a class="tag-chip" href="#must-m2">เสนอถ่ายเพิ่ม M2</a></div>
+</article>
+<article class="card shotcard" id="shot-4">
+<figure><img class="shot-img" src="fabimg/s04.jpg" alt="ช็อต 4 ลายทอเม็ดข้าวสาร" loading="lazy"><figure class="second-img"><img src="fabimg/fabric_rice.jpg" alt="ตัวอย่างลายทอ p4_rice — ผ้าเม็ดข้าวสาร" loading="lazy"></figure><figcaption class="src-cap">ที่มา: 281169\ฟุตเทจ\C0820.MP4 (2.0–5.5s) · p4_rice.png · ชิป c4_rice_0..2</figcaption></figure>
+<div class="shot-head">ช็อต 4 · 0:15–0:21</div>
+<p class="narr">“ลายเม็ดข้าวสารชัดครับ ซับเหงื่อไว ไม่อมเหงื่อ ได้ลุคเท่สายสปอร์ต บวกเพิ่ม 10 บาทครับ”</p>
+<div class="onscreen"><span class="mini-label">ข้อความบนจอ</span><p>แนะนำ · ผ้าเม็ดข้าวสาร (+10 บาท)<br>ภาพจริง / ตัวอย่างผ้า<br>ชิป: ซับเหงื่อไว · ไม่อมเหงื่อ · ลุคสปอร์ต</p></div>
+<div class="tipbox"><span class="tip-label">คำแนะนำ</span><span class="status-row"><span class="status-chip">ภาพจริง</span><span class="status-chip">กราฟิกบอร์ด — สร้างตอนตัดต่อ</span></span><p>แผงบนเป็นมาโครผ้าจริง แผงล่างใช้ p4_rice.png เรียงชิปตามลำดับ ซับเหงื่อไว → ไม่อมเหงื่อ → ลุคสปอร์ต ราคา +10 อยู่บนจอแล้ว ไม่ต้องย้ำยาวในภาพ</p></div>
+<div class="tag-row"><a class="tag-chip" href="#should-s3">เสนอถ่ายเพิ่ม S3</a></div>
+</article>
+<article class="card shotcard" id="shot-5">
+<figure><img class="shot-img" src="fabimg/s05.jpg" alt="ช็อต 5 เสื้อคอวีและเสื้อทีม" loading="lazy"><figcaption class="src-cap">ที่มา: 281169\ฟุตเทจ\C0858.MP4 · 3D no arms_0.jpg #20 · 3D + SIZE_1.jpg</figcaption></figure>
+<div class="shot-head">ช็อต 5 · 0:21–0:25</div>
+<p class="narr">“ตัวอย่างคอวีคู่เม็ดข้าวสารครับ เปลี่ยนผ้าได้อิสระครับ”</p>
+<div class="onscreen"><span class="mini-label">ข้อความบนจอ</span><p>ป้ายเขียว: คอวี คู่ผ้าเม็ดข้าวสาร (+10)<br>เปลี่ยนผ้าได้อิสระ</p></div>
+<div class="tipbox"><span class="tip-label">คำแนะนำ</span><span class="status-row"><span class="status-chip">ภาพทดแทนทรงทั่วไป — ไม่ระบุชื่อชนิด</span></span><p>สไลด์เสื้อ 3 แบบชั้นละสั้น ๆ ป้ายเขียวชี้คอวี ห้ามป้ายชื่อชนิดใต้ภาพ (บาสในช็อตนี้คือ mockup แขนกุด #20)</p><div class="mock-note">ไฟล์ทดแทน: mockup บาส #20 (3D no arms_0) · กลุ่ม A</div></div>
+<div class="tag-row"><a class="tag-chip" href="#must-m1">เสนอถ่ายเพิ่ม M1</a><a class="tag-chip" href="#must-m5">เสนอถ่ายเพิ่ม M5</a><a class="tag-chip" href="#should-s4">เสนอถ่ายเพิ่ม S4</a></div>
+</article>
+<article class="card shotcard" id="shot-6">
+<figure><img class="shot-img" src="fabimg/s06.jpg" alt="ช็อต 6 ผ้ารังผึ้งหมุนจีบ" loading="lazy"><figcaption class="src-cap">ที่มา: 281169\ฟุตเทจ\C0802.MP4 (2.0–6.0s)</figcaption></figure>
+<div class="shot-head">ช็อต 6 · 0:25–0:28</div>
+<p class="narr">“วอลเลย์บอลกับทีม Esport แนะนำผ้ารังผึ้งครับ”</p>
+<div class="onscreen"><span class="mini-label">ข้อความบนจอ</span><p>01 เสื้อกีฬาทุกชนิด · วอลเลย์บอล / Esport<br>แนวทางแนะนำ ผ้ารังผึ้ง</p></div>
+<div class="tipbox"><span class="tip-label">คำแนะนำ</span><span class="status-row"><span class="status-chip">ภาพจริง</span></span><p>Whip Left เข้าผ้ารังผึ้งหมุนจีบสโลว์ 0.5x ต้องเห็นลายหกเหลี่ยมชัดภายใน 3 วิแรกของช็อต</p></div>
+<div class="tag-row"><a class="tag-chip" href="#must-m2">เสนอถ่ายเพิ่ม M2</a></div>
+</article>
+<article class="card shotcard" id="shot-7">
+<figure><img class="shot-img" src="fabimg/s07.jpg" alt="ช็อต 7 ลายทอหกเหลี่ยมรังผึ้ง" loading="lazy"><figure class="second-img"><img src="fabimg/fabric_honey.jpg" alt="ตัวอย่างลายทอ p4_honey — ผ้ารังผึ้ง" loading="lazy"></figure><figcaption class="src-cap">ที่มา: 281169\ฟุตเทจ\C0830.MP4 (2.0–5.5s) · p4_honey.png · ชิป c4_honey_0..2</figcaption></figure>
+<div class="shot-head">ช็อต 7 · 0:28–0:33</div>
+<p class="narr">“ลายทอทรงหกเหลี่ยมครับ น้ำหนักเบา ใส่สบาย ได้ลุคพรีเมี่ยม บวกเพิ่ม 20 บาทครับ”</p>
+<div class="onscreen"><span class="mini-label">ข้อความบนจอ</span><p>แนะนำ · ผ้ารังผึ้ง (+20 บาท)<br>ภาพจริง / ตัวอย่างผ้า<br>ชิป: ลายหกเหลี่ยม · น้ำหนักเบา · ลุคพรีเมี่ยม</p></div>
+<div class="tipbox"><span class="tip-label">คำแนะนำ</span><span class="status-row"><span class="status-chip">ภาพจริง</span><span class="status-chip">กราฟิกบอร์ด — สร้างตอนตัดต่อ</span></span><p>ใช้สูตรเดียวกับช็อต 4: มาโครจริงบน + p4_honey.png ล่าง + ชิป ลายหกเหลี่ยม → น้ำหนักเบา → ลุคพรีเมี่ยม (+20)</p></div>
+<div class="tag-row"><a class="tag-chip" href="#should-s3">เสนอถ่ายเพิ่ม S3</a></div>
+</article>
+<article class="card shotcard" id="shot-8">
+<figure><img class="shot-img" src="fabimg/s08.jpg" alt="ช็อต 8 เสื้อทีมและโรงพิมพ์" loading="lazy"><figcaption class="src-cap">ที่มา: 071269\ภาพเสื้อ 3D\3D + ตารางไซส์ (ครอปตัดตารางไซส์) · 031269\C0892.MP4 (11.0–12.6s)</figcaption></figure>
+<div class="shot-head">ช็อต 8 · 0:33–0:35</div>
+<p class="narr narr-none">(ไม่มีพากย์ — B-roll โรงพิมพ์สั้น ๆ เป็นตัวเชื่อม)</p>
+<div class="onscreen"><span class="mini-label">ข้อความบนจอ</span><p>ป้ายเขียว: แนะนำ: ผ้ารังผึ้ง (+20)<br>เลือกผ้าเองได้อิสระ</p></div>
+<div class="tipbox"><span class="tip-label">คำแนะนำ</span><span class="status-row"><span class="status-chip">ภาพทดแทนทรงทั่วไป — ไม่ระบุชื่อชนิด</span></span><p>B-roll โรงพิมพ์สั้น ๆ แทรกระหว่างเสื้อทีม ปล่อยเป็นจังหวะหายใจ ไม่มีพากย์และห้ามป้ายชื่อวอลเลย์บอล/Esport ใต้ภาพ เพราะภาพที่มีเป็นทรงทีมทั่วไป</p><div class="mock-note">ไฟล์ทดแทน: mockup กลุ่ม A (3D + ตารางไซส์)</div></div>
+<div class="tag-row"><a class="tag-chip" href="#must-m3">เสนอถ่ายเพิ่ม M3</a><a class="tag-chip" href="#should-s4">เสนอถ่ายเพิ่ม S4</a></div>
+</article>
+<article class="card shotcard" id="shot-9">
+<figure><img class="shot-img" src="fabimg/s09.jpg" alt="ช็อต 9 ผ้าไมโครเรียบ" loading="lazy"><figcaption class="src-cap">ที่มา: 281169\ฟุตเทจ\C0805.MP4 · 031269\VID_20261202_152622.mp4 (15.0–17.2s) · 3D แขนยาว.jpg #22</figcaption></figure>
+<div class="shot-head">ช็อต 9 · 0:35–0:39</div>
+<p class="narr">“เสื้อตกปลาและกีฬาอื่น ๆ อีกมาก ก็สั่งพิมพ์ลายได้หมดครับ”</p>
+<div class="onscreen"><span class="mini-label">ข้อความบนจอ</span><p>01 เสื้อกีฬาทุกชนิด · ตกปลา / และอื่น ๆ อีกมาก<br>สั่งพิมพ์ลายทั้งตัวได้หมด</p></div>
+<div class="tipbox"><span class="tip-label">คำแนะนำ</span><span class="status-row"><span class="status-chip">ภาพจริง</span></span><p>คัตจากผ้าไมโครหมุนจีบเข้าผ้าพิมพ์สีสดแล้วต่อเสื้อตกปลาแขนยาว #22 ห้ามพิมพ์ชื่อชนิดใต้ภาพ ใช้รูปทรงที่อ่านออกเอง</p></div>
+<div class="tag-row"><a class="tag-chip" href="#must-m2">เสนอถ่ายเพิ่ม M2</a></div>
+</article>
+<article class="card shotcard" id="shot-10">
+<figure><img class="shot-img" src="fabimg/s10.jpg" alt="ช็อต 10 ลายทอไมโครเรียบ" loading="lazy"><figure class="second-img"><img src="fabimg/fabric_micro.jpg" alt="ตัวอย่างลายทอ p4_micro — ผ้าไมโครเรียบ" loading="lazy"></figure><figcaption class="src-cap">ที่มา: 281169\ฟุตเทจ\C0815.MP4 (2.0–5.5s) · p4_micro.png · ชิป c4_micro_0..2</figcaption></figure>
+<div class="shot-head">ช็อต 10 · 0:39–0:44</div>
+<p class="narr">“เน้นคุ้มค่าใส่สบาย แนะนำผ้าไมโครเรียบ ไม่บวกเพิ่ม ผิวเรียบเนียน แห้งไว ไม่ยับครับ”</p>
+<div class="onscreen"><span class="mini-label">ข้อความบนจอ</span><p>แนะนำ · ผ้าไมโครเรียบ (ไม่บวกเพิ่ม)<br>ภาพจริง / ตัวอย่างผ้า<br>ชิป: เรียบเนียน · แห้งไว · ไม่ยับ</p></div>
+<div class="tipbox"><span class="tip-label">คำแนะนำ</span><span class="status-row"><span class="status-chip">ภาพจริง</span><span class="status-chip">กราฟิกบอร์ด — สร้างตอนตัดต่อ</span></span><p>สูตรเดียวกับช็อต 4/7 (p4_micro.png) เน้นคำว่า "ไม่บวกเพิ่ม" บนจอให้ชัด ชิป: เรียบเนียน → แห้งไว → ไม่ยับ</p></div>
+<div class="tag-row"><a class="tag-chip" href="#should-s3">เสนอถ่ายเพิ่ม S3</a></div>
+</article>
+<article class="card shotcard" id="shot-11">
+<figure><img class="shot-img" src="fabimg/s11.jpg" alt="ช็อต 11 เสื้อตกปลาและเสื้อทีม" loading="lazy"><figcaption class="src-cap">ที่มา: 281169\ฟุตเทจ\C0848.MP4 · C0864.MP4 · 3D แขนยาว.jpg #22</figcaption></figure>
+<div class="shot-head">ช็อต 11 · 0:44–0:48</div>
+<p class="narr">“นอกจากผ้า ยังเลือกแบบคอได้ครับ เดี๋ยวดูยูนิฟอร์มต่อเลยครับ”</p>
+<div class="onscreen"><span class="mini-label">ข้อความบนจอ</span><p>ป้ายเขียว: แนะนำ: ไมโครเรียบ (ไม่บวกเพิ่ม)<br>เลือกคอเสื้อ + ผ้าได้อิสระ</p></div>
+<div class="tipbox"><span class="tip-label">คำแนะนำ</span><span class="status-row"><span class="status-chip">ภาพทดแทนทรงทั่วไป — ไม่ระบุชื่อชนิด</span></span><p>เสื้อตกปลาคู่คอลลาจกีฬาอื่น ๆ ป้ายเขียวชี้ไมโครเรียบ ไม่ต้องระบุชื่อชนิดอื่นรายช่อง ภาพรวมอ่านว่า "และอื่น ๆ อีกมาก" ก็พอ</p><div class="mock-note">ไฟล์ทดแทน: mockup ตกปลา #22 (3D แขนยาว)</div></div>
+<div class="tag-row"><a class="tag-chip" href="#must-m1">เสนอถ่ายเพิ่ม M1</a><a class="tag-chip" href="#must-m5">เสนอถ่ายเพิ่ม M5</a></div>
+</article>
+<article class="card shotcard" id="shot-12">
+<figure><img class="shot-img" src="fabimg/s12.jpg" alt="ช็อต 12 เสื้อโปโลยูนิฟอร์ม" loading="lazy"><figcaption class="src-cap">ที่มา: 281169\ฟุตเทจ\C0856.MP4 · C0804.MP4 · 3D BL_0.jpg กลุ่ม RSU B1</figcaption></figure>
+<div class="shot-head">ช็อต 12 · 0:48–0:54</div>
+<p class="narr">“หมวดที่สองครับ เรายังทำยูนิฟอร์มบริษัท ร้านค้า แล้วก็ทีมงาน ทั้งโปโลกับคอกลมเลยครับ”</p>
+<div class="onscreen"><span class="mini-label">ข้อความบนจอ</span><p>02 เสื้อยูนิฟอร์ม · โปโล / คอกลม<br>ยูนิฟอร์มบริษัท · ร้านค้า · ทีมงาน</p></div>
+<div class="tipbox"><span class="tip-label">คำแนะนำ</span><span class="status-row"><span class="status-chip">ภาพจริง</span><span class="status-chip">ภาพทดแทนทรงทั่วไป — ไม่ระบุชื่อชนิด</span></span><p>Whip Left เปิดหมวด 02 โปโลจริงคู่ผ้าข้าวโพดรับแสงให้เห็นความเงา ส่วนคอกลม RSU ห้ามเรียกว่า "คอกลมเปล่า" และห้ามซูมข้อความบนอก</p><div class="mock-note">ไฟล์ทดแทน: คอกลม RSU กลุ่ม B1 (mockup)</div></div>
+<div class="tag-row"><a class="tag-chip" href="#must-m4">เสนอถ่ายเพิ่ม M4</a></div>
+</article>
+<article class="card shotcard" id="shot-13">
+<figure><img class="shot-img" src="fabimg/s13.jpg" alt="ช็อต 13 ลายทอข้าวโพด" loading="lazy"><figure class="second-img"><img src="fabimg/fabric_corn.jpg" alt="ตัวอย่างลายทอ p4_corn — ผ้าข้าวโพด" loading="lazy"></figure><figcaption class="src-cap">ที่มา: 281169\ฟุตเทจ\C0825.MP4 (3.0–6.5s) · p4_corn.png · ชิป c4_corn_0..2</figcaption></figure>
+<div class="shot-head">ช็อต 13 · 0:54–0:58</div>
+<p class="narr">“โปโลแนะนำผ้าข้าวโพดครับ ลายชัด ยืดหยุ่นสูงครับ บวกเพิ่ม 20 บาทครับ”</p>
+<div class="onscreen"><span class="mini-label">ข้อความบนจอ</span><p>แนะนำ · ผ้าข้าวโพด (+20 บาท)<br>ภาพจริง / ตัวอย่างผ้า<br>ชิป: ลายชัด · ยืดหยุ่นสูง · มีความเงา</p></div>
+<div class="tipbox"><span class="tip-label">คำแนะนำ</span><span class="status-row"><span class="status-chip">ภาพจริง</span><span class="status-chip">กราฟิกบอร์ด — สร้างตอนตัดต่อ</span></span><p>มาโครโลโก้ FILEAI บนโปโลข้าวโพดเป็นพระเอก แผงล่าง p4_corn.png ชิป: ลายชัด → ยืดหยุ่นสูง → มีความเงา (+20)</p></div>
+<div class="tag-row"><a class="tag-chip" href="#should-s3">เสนอถ่ายเพิ่ม S3</a></div>
+</article>
+<article class="card shotcard" id="shot-14">
+<figure><img class="shot-img" src="fabimg/s14.jpg" alt="ช็อต 14 เสื้อโปโลซูมปกคอ" loading="lazy"><figcaption class="src-cap">ที่มา: 281169\ฟุตเทจ\C0852.MP4 · C0856.MP4 · 031269\VID_20261202_152836.mp4 (20.0–22.5s)</figcaption></figure>
+<div class="shot-head">ช็อต 14 · 0:58–1:01</div>
+<p class="narr">“โปโลคู่ข้าวโพด พิมพ์ลายทั้งตัวได้ครับ”</p>
+<div class="onscreen"><span class="mini-label">ข้อความบนจอ</span><p>ป้ายเขียว: โปโลคู่ข้าวโพด<br>พิมพ์ลายทั้งตัวได้ · เลือกผ้าได้อิสระ</p></div>
+<div class="tipbox"><span class="tip-label">คำแนะนำ</span><span class="status-row"><span class="status-chip">ภาพจริง</span></span><p>ซูมช้า ๆ เข้าปกคอและอกโปโลใช้ C0852.MP4 เป็นหลัก ป้ายเขียว "โปโลคู่ข้าวโพด · พิมพ์ลายทั้งตัวได้" พอ ไม่ต้องโชว์ราคาซ้ำ</p></div>
+<div class="tag-row"><a class="tag-chip" href="#must-m4">เสนอถ่ายเพิ่ม M4</a></div>
+</article>
+<article class="card shotcard" id="shot-15">
+<figure><img class="shot-img" src="fabimg/s15.jpg" alt="ช็อต 15 เสื้อคอกลมทีมงาน" loading="lazy"><figcaption class="src-cap">ที่มา: 281169\ฟุตเทจ\C0805.MP4 · 3D BL_0.jpg กลุ่ม RSU B1</figcaption></figure>
+<div class="shot-head">ช็อต 15 · 1:01–1:05</div>
+<p class="narr">“ส่วนคอกลมทีมงาน แนะนำไมโครเรียบ ไม่บวกเพิ่มครับ แห้งไว ไม่ยับครับ”</p>
+<div class="onscreen"><span class="mini-label">ข้อความบนจอ</span><p>ยูนิฟอร์มคอกลม · ทีมงาน<br>ป้ายเขียว: แนะนำ: ไมโครเรียบ (ไม่บวกเพิ่ม)</p></div>
+<div class="tipbox"><span class="tip-label">คำแนะนำ</span><span class="status-row"><span class="status-chip">ภาพทดแทนทรงทั่วไป — ไม่ระบุชื่อชนิด</span></span><p>คอกลม RSU คู่ผ้าไมโครเรียบหมุนจีบ ห้ามป้าย/เรียกว่า "คอกลมเปล่า" ห้ามซูมข้อความอก ป้ายเขียวแนะนำไมโครเรียบ (ไม่บวกเพิ่ม)</p><div class="mock-note">ไฟล์ทดแทน: คอกลม RSU กลุ่ม B1 (mockup)</div></div>
+
+</article>
+<article class="card shotcard" id="shot-16">
+<figure><img class="shot-img" src="fabimg/s16.jpg" alt="ช็อต 16 เครื่องจักรในโรงงาน" loading="lazy"><figcaption class="src-cap">ที่มา: 031269\C0892.MP4 (11.0–12.6s) → VID_20261202_163315.mp4 (0.6–2.1s) → VID_20261202_152836.mp4 (14.0–16.2s) → C0886/C0889</figcaption></figure>
+<div class="shot-head">ช็อต 16 · 1:05–1:10</div>
+<p class="narr">“FILEAI ผลิตเองในโรงงานครับ พิมพ์ลายทั้งตัว ตัดเลเซอร์ เช็กงานก่อนส่งครับ”</p>
+<div class="onscreen"><span class="mini-label">ข้อความบนจอ</span><p>ชิปมุมล่าง: โรงงานผลิตเอง · พิมพ์ลายทั้งตัว</p></div>
+<div class="tipbox"><span class="tip-label">คำแนะนำ</span><span class="status-row"><span class="status-chip">ภาพจริง</span></span><p>ตัดตามจังหวะ พิมพ์ → เลเซอร์ → เช็กงาน → แพ็กส่ง ช็อตละ ~1.3 วิ ใช้ไฟล์ชั้นบน 031269\ โดยตรง (ไม่ใช่ 031269\ฟุตเทจ\ ตามที่รอบ 1 แก้ path ไว้)</p></div>
+<div class="tag-row"><a class="tag-chip" href="#must-m3">เสนอถ่ายเพิ่ม M3</a></div>
+</article>
+<article class="card shotcard" id="shot-17">
+<figure><img class="shot-img" src="fabimg/s17.jpg" alt="ช็อต 17 สรุปผ้า 4 ชนิด" loading="lazy"><figcaption class="src-cap">ที่มา: 281169\ฟุตเทจ\C0808.MP4 (4.9–9.0s) · บอร์ดสรุป C6 (สไตล์ b4_sum0..4.png)</figcaption></figure>
+<div class="shot-head">ช็อต 17 · 1:10–1:19</div>
+<p class="narr">“สรุปสั้น ๆ ครับ บอลบาสค่ายมวย เม็ดข้าวสาร วอลเลย์อีสปอร์ต รังผึ้ง ตกปลากับคอกลม ไมโครเรียบ โปโลข้าวโพดครับ เลือกคอกับผ้าเองได้อิสระครับ”</p>
+<div class="onscreen"><span class="mini-label">ข้อความบนจอ</span><p>แนวทางแนะนำเลือกผ้า · FILEAI<br>บอล / บาส / ทีมค่ายมวย → เม็ดข้าวสาร (+10)<br>วอลเลย์บอล / Esport → รังผึ้ง (+20)<br>ตกปลา / อื่น ๆ / คอกลม → ไมโครเรียบ (ไม่บวกเพิ่ม)<br>ยูนิฟอร์ม โปโล → ผ้าข้าวโพด (+20)<br>เลือกเปลี่ยนผ้าได้อิสระทุกชนิดงาน</p></div>
+<div class="tipbox"><span class="tip-label">คำแนะนำ</span><span class="status-row"><span class="status-chip">ภาพจริง</span><span class="status-chip">กราฟิกบอร์ด — สร้างตอนตัดต่อ</span></span><p>บอร์ดสรุป C6 บนพื้นผ้า 4 ผืนเบลอมืด ไฮไลต์กรอบเขียวทีละแถวให้ตรงจังหวะพากย์ ซ่อนซับช่วงบอร์ด ราคาและเงื่อนไขเลือกเปลี่ยนผ้าอยู่บนบอร์ดครบแล้ว</p></div>
+<div class="tag-row"><a class="tag-chip" href="#should-s1">เสนอถ่ายเพิ่ม S1</a><a class="tag-chip" href="#should-s2">เสนอถ่ายเพิ่ม S2</a></div>
+</article>
+<article class="card shotcard" id="shot-18">
+<figure><img class="shot-img" src="fabimg/s18.jpg" alt="ช็อต 18 หน้าจอแชต FILEAI" loading="lazy"><figcaption class="src-cap">ที่มา: พื้นหลังจาก C0858/C0848/C0856 มืดลง 60% · การ์ดแชต C7 (สไตล์ chat4_card.png)</figcaption></figure>
+<div class="shot-head">ช็อต 18 · 1:19–1:27</div>
+<p class="narr">“ทักแอดมินขอดูแคตตาล็อกเต็มก่อนได้เลยครับ เราส่งให้ดูก่อน ยังไม่ต้องตัดสินใจสั่งตอนนี้ครับ”</p>
+<div class="onscreen"><span class="mini-label">ข้อความบนจอ</span><p>ฟองแชต: "ขอดูแคตตาล็อกเต็มก่อนได้ไหมครับ?" → "ได้เลยครับ เราส่งให้ดูก่อน ยังไม่ต้องตัดสินใจสั่งตอนนี้ครับ"<br>ขอดู Catalog เต็มก่อนได้เลยครับ · ยังไม่ต้องตัดสินใจสั่งตอนนี้<br>แถบเล็กใต้การ์ด: ขั้นต่ำ 10 ตัว/แบบ · ออกแบบ 1–2 วันทำการหลังมัดจำ · ผลิต 7–10 วันทำการ</p></div>
+<div class="tipbox"><span class="tip-label">คำแนะนำ</span><span class="status-row"><span class="status-chip">กราฟิกบอร์ด — สร้างตอนตัดต่อ</span></span><p>พื้นหลังเสื้อทีมมืดลง 60% ให้การ์ดแชต C7 เด่นสุด โฮลด์แถบเงื่อนไขเล็กใต้การ์ด ~2 วิให้อ่านจบ ห้ามใส่ราคาตั้งต้น/มัดจำ 300/เบอร์-ที่อยู่</p></div>
+
+</article>
+<article class="card shotcard" id="shot-19">
+<figure><img class="shot-img" src="fabimg/s19.jpg" alt="ช็อต 19 โลโก้ FILEAI จบคลิป" loading="lazy"><figcaption class="src-cap">ที่มา: fileai-logo-trim.png (หรือ fileai-outro.png)</figcaption></figure>
+<div class="shot-head">ช็อต 19 · 1:27–1:29</div>
+<p class="narr narr-none">(ไม่มีเสียงพากย์ — ดนตรีเฟดเอาต์จบ)</p>
+
+<div class="tipbox"><span class="tip-label">คำแนะนำ</span><span class="status-row"><span class="status-chip">ภาพจริง</span></span><p>โลโก้ FILEAI สีขาวกลางจอพื้นดำนิ่ง ๆ 2 วิ ไม่มีพากย์ ไม่มีข้อความเพิ่ม (หมายเหตุงานตัด: โฟลเดอร์ 071269\เพลง\ ยังว่างตามรอบ 1 — เพลงเฟดเอาต์ต้องใส่ตอนตัดต่อ)</p></div>
+
+</article>
+</section>
+<section id="shoot-more">
+<h2>ควรถ่ายเพิ่มไหม?</h2>
+<p class="sub">ถ่ายเพิ่มเฉพาะมุม/แอ็กชันใหม่ 4 รายการ (MUST) — ของเดิมมีไฟล์จริงครบตามตาราง ไม่ถ่ายซ้ำ</p>
+<h3 class="group-h"><span class="bigchip must">MUST</span> ถ่ายเพิ่ม — ทำจบในวันเดียวด้วยมือถือ+ขาตั้ง</h3>
+<article class="card shootcard" id="must-m1">
+<figure class="refwrap"><img src="fabimg/p3_v_shirt.jpg" alt="เฟรมอ้างอิงใกล้สุด: เสื้อบอลคอวีจริง C0858.MP4 — ช็อต 5 ยังมี mockup บาส #20" loading="lazy"><span class="ref-badge">ภาพอ้างอิง — ไม่ใช่ภาพที่จะถ่าย</span><figcaption class="src-cap">เฟรมอ้างอิงใกล้สุด: เสื้อบอลคอวีจริง C0858.MP4 — ช็อต 5 ยังมี mockup บาส #20</figcaption></figure>
+<div class="chip-row"><span class="bigchip must">MUST</span><span class="code-chip">M1</span></div>
+<h3>คนใส่เสื้อจริงล็อกมุมเดิม สลับลายทุก ~1.5 วิ (ยืมโครง Top 1 viral: มุมเดิม before→after รัว)</h3>
+<p><b>ถ่ายอะไร:</b> พนักงานเดิม (หรือหุ่นยืนนิ่ง) ใส่เสื้อตัวอย่างจริงที่มีอยู่แล้วในโรงงาน สลับ 3–4 แบบในมุมเดิมเป๊ะ เช่น เสื้อบอลจริงตัวเดียวกับใน C0858.MP4 → เสื้อทีมฟ้าหมายเลข 10 (C0848) → โปโลจริง (C0856) หันไหล่ซ้าย-ขวาแบบเดิมทุกคัต มาร์กตำแหน่งเท้าด้วยเทปพื้น</p>
+<p><b>นานเท่าไร:</b> ถ่ายคลิปต้นทางต่อเนื่อง ~20–30 วิ (2 เทค) เอาไปตัดทุก ~1.5 วิ ใช้จริงช็อต 1 (7 วิ) + แทรกช็อต 5/11 ได้</p>
+<p><b>ตั้งกล้อง / มุมกล้อง:</b> ขาตั้งล็อก ระยะกลาง-ใกล้เห็นอกถึงเอว แสงหน้าเสื้อสม่ำเสมอ ห้ามแพน/ห้ามถือมือสั่น</p>
+<p><b>ช็อตที่จะดีขึ้น:</b> ช็อต 1 (ตอนนี้เป็นคอลลาจ mockup ลอย ๆ ไม่มีคนใส่/ไม่มีสเกลจริง — shot map รอบ 1 จัดช็อต 1 เป็น "ไม่แน่ใจ") · ช็อต 5, 11 (บาส/ทีมอื่นตอนนี้เป็น mockup 3D) <span class="shot-links">(<a href="#shot-1">ช็อต 1</a> <a href="#shot-5">ช็อต 5</a> <a href="#shot-11">ช็อต 11</a>)</span></p>
+<p><b>เหตุผลช่องว่างภาพ:</b> ช่องว่างหลักของงานนี้คือ ภาพทดแทน generic ไม่มีคนใส่จริง — mockup 29 ไฟล์เป็นภาพแบนหน้า-หลัง ไม่มีสเกลคนใส่และการเคลื่อนไหว ทำให้ hook ช็อต 1 อ่อนกว่าที่ viral Top 1 พิสูจน์ว่า "คนเปลี่ยนในมุมเดิม" หยุดนิ้วได้สุด</p>
+<p class="warn-box"><b>ข้อระวัง:</b> ใช้เฉพาะคนเดิมที่ยินยอมให้ถ่าย/เผยแพร่ (ห้ามเอาคนแปลกหน้า) · ห้ามอ้างว่าแบบที่ใส่คือชนิดกีฬาเฉพาะถ้าเสื้อตัวนั้นไม่ได้ยืนยันว่าเป็นชนิดนั้น (ใส่ป้ายเฉพาะเท่าที่ตัวเสื้อพิสูจน์ได้) · พ้น/คร็อปโลโก้สปอนเซอร์หรือทีมลูกค้าบนเสื้อถ้าไม่ได้รับอนุญาตจากเจ้าของงานนั้น</p>
+</article>
+<article class="card shootcard" id="must-m2">
+<figure class="refwrap"><img src="fabimg/s03.jpg" alt="เฟรมอ้างอิงใกล้สุด: ผ้าเม็ดข้าวสารหมุนจีบ C0803.MP4 (ช็อต 3) — ยังไม่มีมือดึงผ้า" loading="lazy"><span class="ref-badge">ภาพอ้างอิง — ไม่ใช่ภาพที่จะถ่าย</span><figcaption class="src-cap">เฟรมอ้างอิงใกล้สุด: ผ้าเม็ดข้าวสารหมุนจีบ C0803.MP4 (ช็อต 3) — ยังไม่มีมือดึงผ้า</figcaption></figure>
+<div class="chip-row"><span class="bigchip must">MUST</span><span class="code-chip">M2</span></div>
+<h3>มือถือ-ดึงยืด-ลูบผ้า 4 ชนิดบนโต๊ะ top-down (ยืมโครง Top 2: macro ผ้าเต็มเฟรม)</h3>
+<p><b>ถ่ายอะไร:</b> มือลูบและดึงยืดเบา ๆ ผ้าตัวอย่าง 4 ชนิดที่มีอยู่แล้ว (ผืนเดียวกับในฟุต C0802–C0806) วางบนโต๊ะผืนเดียว เห็นลายทอและความยืดหยุ่นในมือจริง ผืนละหนึ่งแอ็กชันช้า ๆ</p>
+<p><b>นานเท่าไร:</b> ~15–20 วิรวม (ผืนละ 4–5 วิ) ตัดใช้ผืนละ ~3 วิ</p>
+<p><b>ตั้งกล้อง / มุมกล้อง:</b> ขาตั้ง top-down ล็อกเหนือโต๊ะ ไฟกระจายไม่เหลือง เลนส์ใกล้พอให้ลายทอเต็มเฟรม มือเข้าออกจากขอบล่างเฟรมแบบเดิมทุกผืน</p>
+<p><b>ช็อตที่จะดีขึ้น:</b> ช็อต 3, 6, 9 (ตอนนี้เป็นผ้าขาวหมุนจีบเปล่า ๆ ไม่มีมือเทียบสเกล/ความยืดหยุ่น) · แทรกพื้นหลังช็อต 17 ได้แทนการใช้ C0808 ซ้ำกับช็อต 2 <span class="shot-links">(<a href="#shot-3">ช็อต 3</a> <a href="#shot-6">ช็อต 6</a> <a href="#shot-9">ช็อต 9</a> <a href="#shot-17">ช็อต 17</a> <a href="#shot-2">ช็อต 2</a>)</span></p>
+<p><b>เหตุผลช่องว่างภาพ:</b> ฟุตเดิมคือผ้าขวางจีบบนโต๊ะเหมือนผ้าเปล่า ไม่สื่อ "ของจริงอยู่ในมือ" และคุณสมบัติอย่าง "ยืดหยุ่นสูง" (ช็อต 13) ต้องเห็นการดึงจริงจึงเชื่อ — นี่คือ macro แอ็กชันมือถือเฉพาะจุดที่ไฟล์เดิมไม่มี (ไฟล์เดิมเป็น macro ลายนิ่งบนเสื้อสำเร็จ)</p>
+<p class="warn-box"><b>ข้อระวัง:</b> ดึงเบา ๆ พอให้เห็นลาย/ความยืด อย่าดึงจนผ้ายืดเสียทรง · มือเปล่าไม่มีแหวน/นาฬิกาเห็นโลโก้แบรนด์อื่น · ห้ามเคลมทดสอบซัก/ทนทานที่ไม่ได้ถ่ายให้เห็นจริง (โครง B4 — เคลมได้เฉพาะที่เห็นในเฟรม)</p>
+</article>
+<article class="card shootcard" id="must-m3">
+<figure class="refwrap"><img src="fabimg/fac_print.jpg" alt="เฟรมอ้างอิงใกล้สุด: 031269\C0892.MP4 ช่วง 11.0–12.6s (B-roll โรงพิมพ์ในช็อต 8)" loading="lazy"><span class="ref-badge">ภาพอ้างอิง — ไม่ใช่ภาพที่จะถ่าย</span><figcaption class="src-cap">เฟรมอ้างอิงใกล้สุด: 031269\C0892.MP4 ช่วง 11.0–12.6s (B-roll โรงพิมพ์ในช็อต 8)</figcaption></figure>
+<div class="chip-row"><span class="bigchip must">MUST</span><span class="code-chip">M3</span></div>
+<h3>มาโครกระบวนการเฉพาะจุด: หัวพิมพ์ซับลิเมชั่นติดผ้า + เลเซอร์ตัดขอบ (มุมล็อกใกล้)</h3>
+<p><b>ถ่ายอะไร:</b> (ก) หัวพิมพ์เครื่องพิมพ์ซับลิเมชั่นขณะพ่นลายลงผ้าในระยะใกล้ เห็นสีลงผ้าเป็นเส้น (ข) เครื่องเลเซอร์ CNC ขณะตัดขอบผ้าในระยะใกล้ เห็นรอยตัด/ขอบผ้า</p>
+<p><b>นานเท่าไร:</b> แบบละ ~8–10 วิ (อย่างน้อยแบบละ 2 เทคสั้น) เอาไปใช้จริงแบบละ 1.3–1.6 วิ</p>
+<p><b>ตั้งกล้อง / มุมกล้อง:</b> ขาตั้งล็อก มุมใกล้ 45 องศาเอียงเข้าหาจุดทำงาน ไม่เดินถือ ไม่ซูมระหว่างถ่าย (คร็อปตอนตัด)</p>
+<p><b>ช็อตที่จะดีขึ้น:</b> ช็อต 8 (B-roll โรงพิมพ์ตอนนี้ใช้ 031269\C0892.MP4 แค่ช่วง 11.0–12.6s เป็นภาพกว้างสั้น ไม่เห็นว่าเกิดอะไรขึ้น) · ช็อต 16 (proof 4 ช็อตกระโดดเร็ว ไม่มี detail จุดทำงานให้จำ) <span class="shot-links">(<a href="#shot-8">ช็อต 8</a> <a href="#shot-16">ช็อต 16</a>)</span></p>
+<p><b>เหตุผลช่องว่างภาพ:</b> นี่คือช่องว่าง "ไม่มี macro กระบวนการเฉพาะจุด" ที่โจทย์ระบุ — ฟุตโรงงานเดิมยืนยันว่ามีไฟล์และใช้ได้ (รอบ 1: ช็อต 16 พร้อมใช้*) แต่เป็นภาพรวมสั้น ๆ ทั้ง 4 ขั้นตอน ผู้ชมจับไม่ได้ว่า "พิมพ์ทั้งตัว/ตัดเลเซอร์" หน้าตาเป็นอย่างไร</p>
+<p class="warn-box"><b>ข้อระวัง:</b> ถ่ายเลเซอร์จากจุดปลอดภัย/หลังแผ่นป้องกันของเครื่อง ห้ามจ้องลำแสงเลเซอร์ตรง ๆ ห้ามเปิดฝาครอบเครื่องเพื่อถ่าย · คร็อปพ้นโลโก้/ชื่อรุ่นเครื่องแบรนด์อื่นและหน้าจอควบคุมที่อาจมีโลโก้ · ห้ามถ่ายหน้าจอเครื่องเป็นหลัก (เสี่ยง moiré/แสงกะพริบ — บทเรียน Top 3 viral)</p>
+</article>
+<article class="card shootcard" id="must-m4">
+<figure class="refwrap"><img src="fabimg/s14.jpg" alt="เฟรมอ้างอิงใกล้สุด: โปโลซูมปกคอ C0852.MP4 (ช็อต 14)" loading="lazy"><span class="ref-badge">ภาพอ้างอิง — ไม่ใช่ภาพที่จะถ่าย</span><figcaption class="src-cap">เฟรมอ้างอิงใกล้สุด: โปโลซูมปกคอ C0852.MP4 (ช็อต 14)</figcaption></figure>
+<div class="chip-row"><span class="bigchip must">MUST</span><span class="code-chip">M4</span></div>
+<h3>คนใส่โชว์ปก-อกใกล้ + ก้าวเข้ากล้อง 1 ก้าว (detail reveal แบบ Top 2)</h3>
+<p><b>ถ่ายอะไร:</b> คนเดิมใส่โปโลจริงตัวเดียวกับใน C0852.MP4 (กรมท่า-แดง) ยืนมุมเดิมแล้วก้าวเข้าใกล้กล้อง 1 ก้าวให้เห็นปกคอ สาบกระดุม และอกพิมพ์ใกล้ ๆ ต่อด้วยเสื้อทีมจริงอีก 1 ตัวโชว์อกแบบเดียวกัน</p>
+<p><b>นานเท่าไร:</b> ~15 วิรวม 2 ตัว (ตัวละ ~7 วิ) ตัดใช้ตัวละ 3–4 วิ</p>
+<p><b>ตั้งกล้อง / มุมกล้อง:</b> ขาตั้งล็อกระยะเอวขึ้นไป กล้องนิ่งตลอด คนเป็นฝ่ายเดินเข้าหากล้องเอง (ห้ามดันกล้องเข้าหาคน)</p>
+<p><b>ช็อตที่จะดีขึ้น:</b> ช็อต 12, 14 (โปโลตอนนี้เป็นเสื้อแขวน/ครึ่งตัวนิ่งใน C0856/C0852) · ส่งเสริมช็อต 15 ได้ถ้าใช้เสื้อทีมแขนสั้นจริงที่มีตัวจริงอยู่แล้วในโรงงาน <span class="shot-links">(<a href="#shot-12">ช็อต 12</a> <a href="#shot-14">ช็อต 14</a> <a href="#shot-15">ช็อต 15</a>)</span></p>
+<p><b>เหตุผลช่องว่างภาพ:</b> คู่ P1 ในสเปกแก้บท (โปโลคู่ผ้าข้าวโพด) เป็นหมุดขายหลักของหมวด 02 แต่ภาพที่มีเป็นแขวนลอย ไม่มี "คนใส่จริงโชว์ปก" ให้เทียบกับคอกลม และช่วยให้ช็อต 14 ที่พากย์ว่า "พิมพ์ลายทั้งตัวได้" มีภาพคนใส่ยืนยันแทนภาพแขวน</p>
+<p class="warn-box"><b>ข้อระวัง:</b> ใช้เฉพาะตัวอย่างโปโล/เสื้อทีมที่ถ่ายฟุตจริงไว้แล้ว (มีตัวจริงยืนยัน) · ห้ามสั่งถ่ายคอกลมเปล่าใหม่ถ้าไม่มีตัวจริงอยู่แล้ว — ช็อต 15 ยังคงใช้ mockup RSU เดิมตามสคริปต์และห้ามป้ายว่า "คอกลมเปล่า" · โลโก้อกเป็นโลโก้ FILEAI ในฟุตเดิมอยู่แล้ว ใช้ได้; ถ้าเสื้อตัวอื่นมีโลโก้ลูกค้า ให้ขออนุญาตเจ้าของงานก่อนเผยแพร่</p>
+</article>
+<article class="card shootcard" id="must-m5">
+<figure class="refwrap"><img src="fabimg/s11.jpg" alt="เฟรมอ้างอิงใกล้สุด: เสื้อตกปลา/เสื้อทีมในช็อต 11 (mockup แบนหน้า-หลัง)" loading="lazy"><span class="ref-badge">ภาพอ้างอิง — ไม่ใช่ภาพที่จะถ่าย</span><figcaption class="src-cap">เฟรมอ้างอิงใกล้สุด: เสื้อตกปลา/เสื้อทีมในช็อต 11 (mockup แบนหน้า-หลัง)</figcaption></figure>
+<div class="chip-row"><span class="bigchip must">MUST</span><span class="code-chip">M5</span> <span class="supp-note">ถ่ายต่อจาก M1 ในวันเดียวกัน</span></div>
+<h3>หันหลังโชว์ลายหลังบนคนจริง มุมเดิม (หลังเสื้อในสเกลคนใส่)</h3>
+<p><b>ถ่ายอะไร:</b> คนเดิมจาก M1 หันหลังให้กล้องมุมเดิม โชว์ลายพิมพ์หลังเสื้อทีม 1–2 แบบ แล้วหันกลับด้านหน้าตามมาร์กเดิม</p>
+<p><b>นานเท่าไร:</b> ~10 วิ (ถ่ายต่อเนื่องกับเซ็ต M1 ในวันเดียวกัน ไม่ต้องตั้งฉากใหม่)</p>
+<p><b>ตั้งกล้อง / มุมกล้อง:</b> ขาตั้งเดิมของ M1 ระยะกลางเห็นทั้งตัวเสื้อด้านหลัง แสงหลังเสื้อสม่ำเสมอ</p>
+<p><b>ช็อตที่จะดีขึ้น:</b> ช็อต 5, 11 (mockup ที่มีเป็นภาพแบนหน้า-หลัง ไม่มีสเกลคนใส่จริง) · เป็นตัวเลือกเปิดคอลลาจในช็อต 1 ได้อีกหนึ่งคัต <span class="shot-links">(<a href="#shot-5">ช็อต 5</a> <a href="#shot-11">ช็อต 11</a> <a href="#shot-1">ช็อต 1</a>)</span></p>
+<p><b>เหตุผลช่องว่างภาพ:</b> งานพิมพ์ลายทั้งตัวขาย "ลายหลัง" ด้วย แต่ไฟล์ที่มีทั้งหมดเป็นภาพแบนราบ/เสื้อแขวน ผู้ชมไม่เห็นว่าลายหลังอยู่บนคนจริงแล้วคลุมตัวอย่างไร — เติมช่องว่าง "ไม่มีคนใส่จริง" ฝั่งด้านหลังด้วยต้นทุนเพิ่มแทบเป็นศูนย์เพราะถ่ายต่อจาก M1</p>
+<p class="warn-box"><b>ข้อระวัง:</b> ลายหลัง/ชื่อ-เบอร์บนเสื้อทีมอาจเป็นข้อมูลลูกค้าเฉพาะราย ต้องได้รับอนุญาตจากเจ้าของทีมนั้นก่อนใช้เผยแพร่ ถ้าไม่มีอนุญาตให้ใช้เฉพาะเสื้อตัวอย่างโลโก้ FILEAI · ห้ามอ้างชนิดกีฬาเฉพาะจากลายหลังถ้าเสื้อตัวนั้นระบุชนิดไม่ได้</p>
+</article>
+<h3 class="group-h"><span class="bigchip should">SHOULD</span> ถ่ายถ้าสะดวก</h3>
+<article class="card shootcard" id="should-s1">
+<figure class="refwrap"><img src="fabimg/s01.jpg" alt="เฟรมอ้างอิงใกล้สุด: คอลลาจช็อต 1 (mockup 6 ช่อง)" loading="lazy"><span class="ref-badge">ภาพอ้างอิง — ไม่ใช่ภาพที่จะถ่าย</span><figcaption class="src-cap">เฟรมอ้างอิงใกล้สุด: คอลลาจช็อต 1 (mockup 6 ช่อง)</figcaption></figure>
+<div class="chip-row"><span class="bigchip should">SHOULD</span><span class="code-chip">S1</span></div>
+<h3>รูดแผ่นม็อคอัพกระดาษบนโต๊ะเผยเสื้อจริง (ยืมโครง Top 3 viral)</h3>
+<p><b>ถ่ายอะไร:</b> พิมพ์ไฟล์ mockup ที่มีอยู่ (เช่น บาส #20, ตกปลา #22) เป็นแผ่น A4 วางกองบนโต๊ะ มือรูดแผ่นบนออกทีละแผ่น เผยแผ่นล่าง มุมเดิมเป๊ะ สุดท้ายรูดออกเผยเสื้อจริงพับวางใต้กองที่เป็นลายเดียวกับแผ่นสุดท้าย</p>
+<p><b>นานเท่าไร:</b> ~15 วิ</p>
+<p><b>ตั้งกล้อง / มุมกล้อง:</b> ขาตั้ง top-down ล็อกเหนือโต๊ะ มาร์กมุมกระดาษด้วยเทปใสข้างล่าง</p>
+<p><b>ช็อตที่จะดีขึ้น:</b> ช็อต 1 (ทางเลือก hook แทนคอลลาจนิ่ง) และ ช็อต 17 (ฉากเปิดบอร์ดสรุป) <span class="shot-links">(<a href="#shot-1">ช็อต 1</a> <a href="#shot-17">ช็อต 17</a>)</span></p>
+<p><b>เหตุผลช่องว่างภาพ:</b> ทางเลือก hook แทนคอลลาจนิ่งในช็อต 1 และฉากเปิดบอร์ดสรุปในช็อต 17</p>
+<p class="warn-box"><b>ข้อระวัง:</b> ห้ามถ่ายหน้าจอแท็บเล็ต/แล็ปเป็นวิธีหลัก (moiré + โลโก้เครื่อง) ให้ใช้กระดาษจริงเท่านั้น</p>
+</article>
+<article class="card shootcard" id="should-s2">
+<figure class="refwrap"><img src="fabimg/s02.jpg" alt="เฟรมอ้างอิงใกล้สุด: ผ้า 4 ชนิดวาง 2×2 C0806.MP4 (ช็อต 2)" loading="lazy"><span class="ref-badge">ภาพอ้างอิง — ไม่ใช่ภาพที่จะถ่าย</span><figcaption class="src-cap">เฟรมอ้างอิงใกล้สุด: ผ้า 4 ชนิดวาง 2×2 C0806.MP4 (ช็อต 2)</figcaption></figure>
+<div class="chip-row"><span class="bigchip should">SHOULD</span><span class="code-chip">S2</span></div>
+<h3>ผ้า 4 ชนิดวางคู่เสื้อสำเร็จแต่ละผ้า บนโต๊ะเดียวกัน (top-down ชุดเดียว)</h3>
+<p><b>ถ่ายอะไร:</b> วางผ้าดิบตัวอย่างแต่ละชนิดคู่กับเสื้อพิมพ์เสร็จที่ตัดจากผ้านั้น (เท่าที่ตัวจริงมีอยู่) เรียง 2×2 บนโต๊ะ มือชี้สลับผ้าดิบ→เสื้อสำเร็จทีละคู่</p>
+<p><b>นานเท่าไร:</b> ~20 วิ top-down ล็อก</p>
+
+<p><b>ช็อตที่จะดีขึ้น:</b> ช็อต 2 และ 17 (ตอนนี้ใช้ฟุตผ้า 2×2 ชุดเดียวกัน C0806/C0808 ซ้ำหลังบอร์ดทั้งสองช็อต ภาพคู่ผ้าดิบ-เสื้อสำเร็จชุดเดียวจบปัญหา repetition นี้) <span class="shot-links">(<a href="#shot-2">ช็อต 2</a> <a href="#shot-17">ช็อต 17</a>)</span></p>
+<p><b>เหตุผลช่องว่างภาพ:</b> ตอนนี้ใช้ฟุตผ้า 2×2 ชุดเดียวกัน C0806/C0808 ซ้ำหลังบอร์ดทั้งสองช็อต — ภาพคู่ผ้าดิบ-เสื้อสำเร็จชุดเดียวจบปัญหา repetition นี้</p>
+<p class="warn-box"><b>ข้อระวัง:</b> จับคู่ผ้ากับเสื้อได้เฉพาะคู่ที่พิสูจน์ได้ว่าตัดจากผ้านั้นจริง ห้ามจับมั่วแล้วเคลมว่าเป็นผ้าเดียวกัน</p>
+</article>
+<article class="card shootcard" id="should-s3">
+<figure class="refwrap"><img src="fabimg/fac_sew.jpg" alt="เฟรมอ้างอิงใกล้สุด: รายละเอียดตะเข็บปกเสื้อ — มาโครเดิมในช็อต 4/7/10/13 เป็นลายทอ/โลโก้อก" loading="lazy"><span class="ref-badge">ภาพอ้างอิง — ไม่ใช่ภาพที่จะถ่าย</span><figcaption class="src-cap">เฟรมอ้างอิงใกล้สุด: รายละเอียดตะเข็บปกเสื้อ — มาโครเดิมในช็อต 4/7/10/13 เป็นลายทอ/โลโก้อก</figcaption></figure>
+<div class="chip-row"><span class="bigchip should">SHOULD</span><span class="code-chip">S3</span></div>
+<h3>มาโครตะเข็บปลายแขน/ชายเสื้อบนตัวจริง</h3>
+<p><b>ถ่ายอะไร:</b> มือถือปลายแขนและชายเสื้อจริงให้เห็นตะเข็บ การเย็บ และขอบพิมพ์ใกล้ ๆ บนเสื้อตัวอย่างที่มีอยู่</p>
+<p><b>นานเท่าไร:</b> ~10 วิ ล็อกใกล้แบบ Top 2 (อก→ปก→แขน→หลัง ตัดทุก 1.5 วิ)</p>
+
+<p><b>ช็อตที่จะดีขึ้น:</b> เสริม ช็อต 4, 7, 10, 13 (มาโครเดิมเป็นลายทอ/โลโก้อก ยังไม่มี detail ตะเข็บ) <span class="shot-links">(<a href="#shot-4">ช็อต 4</a> <a href="#shot-7">ช็อต 7</a> <a href="#shot-10">ช็อต 10</a> <a href="#shot-13">ช็อต 13</a>)</span></p>
+<p><b>เหตุผลช่องว่างภาพ:</b> มาโครเดิมเป็นลายทอ/โลโก้อก ยังไม่มี detail ตะเข็บ</p>
+<p class="warn-box"><b>ข้อระวัง:</b> คร็อปพ้นป้ายคอซัพพลายเออร์/โลโก้แบรนด์อื่น ถ้ามีให้พับปกบัง (ตามหมายเหตุ Top 2)</p>
+</article>
+<article class="card shootcard" id="should-s4">
+<figure class="refwrap"><img src="fabimg/s08.jpg" alt="เฟรมอ้างอิงใกล้สุด: เสื้อทีมทรงทั่วไปในช็อต 8 — ไม่มีป้ายชื่อชนิด" loading="lazy"><span class="ref-badge">ภาพอ้างอิง — ไม่ใช่ภาพที่จะถ่าย</span><figcaption class="src-cap">เฟรมอ้างอิงใกล้สุด: เสื้อทีมทรงทั่วไปในช็อต 8 — ไม่มีป้ายชื่อชนิด</figcaption></figure>
+<div class="chip-row"><span class="bigchip should">SHOULD</span><span class="code-chip">S4</span></div>
+<h3>เสื้อชนิดเฉพาะ (วอลเลย์บอล/Esport/ค่ายมวย) — เฉพาะถ้ามีตัวจริงอยู่แล้วในโรงงาน</h3>
+<p><b>ถ่ายอะไร:</b> ถ้าโรงงานมีเสื้อตัวอย่างจริงของ 3 ชนิดนี้อยู่ก่อนแล้ว ให้ถ่ายแขวนราว/ใส่คนแบบเดียวกับเซ็ต M1 ในวันเดียวกัน</p>
+<p><b>นานเท่าไร:</b> ~10 วิ</p>
+<p><b>ตั้งกล้อง / มุมกล้อง:</b> ขาตั้งล็อก</p>
+<p><b>ช็อตที่จะดีขึ้น:</b> ช็อต 1, 5, 8 (สามช็อตที่รอบ 1 จัดว่า "ไม่แน่ใจ" เพราะระบุชนิดเฉพาะจากรูปไม่ได้) <span class="shot-links">(<a href="#shot-1">ช็อต 1</a> <a href="#shot-5">ช็อต 5</a> <a href="#shot-8">ช็อต 8</a>)</span></p>
+<p><b>เหตุผลช่องว่างภาพ:</b> สามช็อตที่รอบ 1 จัดว่า “ไม่แน่ใจ” เพราะระบุชนิดเฉพาะจากรูปไม่ได้</p>
+<p class="warn-box"><b>ข้อระวัง:</b> เงื่อนไขตายตัว: ถ้าไม่มีตัวจริงอยู่แล้ว ห้ามยืม/ซื้อ/ถ่ายเสื้อทีมอื่นมาอ้างว่าเป็นชนิดนั้น และห้ามถ่ายเสื้อที่เห็นโลโก้ทีม/สปอนเซอร์อื่นโดยไม่ได้รับอนุญาต — ใช้ภาพทรงทั่วไปเดิมแบบไม่ป้ายชื่อชนิดตามสคริปต์ปัจจุบันต่อไป (ถือว่าเพียงพอแล้วเชิงบรรณาธิการ)</p>
+</article>
+<h3 class="group-h"><span class="bigchip noshoot">ไม่ต้องถ่าย</span> มีไฟล์จริงยืนยันแล้ว (ตรวจรอบ 1) — ไม่ต้องถ่ายซ้ำ</h3>
+<div class="card noshoot-card"><table><tr><th>กลุ่ม</th><th>มีจริงแล้ว (ไฟล์)</th><th>ช็อตที่ใช้</th></tr>
+<tr><td><b>ฟุตผ้า 4 ชนิดหมุนจีบ/วาง 2×2</b></td><td>281169\ฟุตเทจ\C0802.MP4 (รังผึ้ง) · C0803 (เม็ดข้าวสาร) · C0804 (ข้าวโพด) · C0805 (ไมโครเรียบ) · C0806, C0808 (4 ผืน 2×2) — EXISTS ครบ duration ตรงสคริปต์</td><td>2, 3, 6, 9, 12, 15, 17</td></tr><tr><td><b>มาโครลายทอผ้า 4 ชนิด</b></td><td>C0820 (เม็ดข้าวสาร) · C0830 (รังผึ้ง) · C0815 (ไมโครเรียบ) · C0825 (ข้าวโพด/โลโก้ FILEAI)</td><td>4, 7, 10, 13</td></tr><tr><td><b>เสื้อจริงถ่ายแขวนเต็มตัว</b></td><td>C0858 (บอลคอวี) · C0856, C0852 (โปโล) · C0848 (ฟ้า เบอร์ 10) · C0864 (ขาวลายญี่ปุ่น)</td><td>1, 5, 11, 12, 14, 18</td></tr><tr><td><b>Mockup 3D 071269 (29 ไฟล์)</b></td><td>บาสแขนกุด #20 · ตกปลาแขนยาว #22 · คอกลม RSU กลุ่ม B1 (5 ไฟล์) · เสื้อทีมกลุ่ม A (14 ไฟล์ มีแถบตารางไซส์ต้องคร็อปออก) · โปโลเปล่า #29</td><td>1, 5, 8, 9, 11, 12, 15</td></tr><tr><td><b>Proof แพ็กของ/โรงงาน 031269</b></td><td>C0892, VID_20261202_163315, VID_20261202_152836, VID_20261202_152622, C0886, C0889 (ชั้นบน 031269\ ทั้งหมด)</td><td>8, 9, 14, 16</td></tr><tr><td><b>กราฟิกสำเร็จรูป</b></td><td>p4_rice/honey/micro/corn.png · ชิป c4_*_0..2.png · chat4_card.png · บอร์ด b4_sum0..4.png · fileai-outro.png และโลโก้ fileai-logo-trim.png</td><td>4, 7, 10, 13, 17, 18, 19</td></tr>
+</table><p class="nosh-summary">อย่าถ่ายผ้าเปล่าหมุนจีบเพิ่ม อย่าถ่าย mockup ซ้ำเป็นภาพนิ่งใหม่ และอย่าถ่ายขั้นตอนแพ็ก/พิมพ์มุมกว้างซ้ำ — MUST ด้านบนทั้งหมดคือ **มุม/แอ็กชันใหม่** (คนใส่จริง มือดึงผ้า macro จุดทำงาน) ไม่ใช่การถ่ายของเดิมอีกรอบ</p></div>
+</section>
 <h2>คอ + ผ้า จับคู่ไหนดี</h2><p class="sub">ดูรูปก่อน — ชื่อคู่ อ่านจบใน 2 วิ</p>
 <div class="card"><p class="pair-title">โปโล + ข้าวโพด <span class="price">(+20)</span></p><div class="pair-imgs"><figure><img src="fabimg/p1_polo_shirt.jpg" alt="เสื้อโปโลสีเทา" loading="lazy"><figcaption>เสื้อโปโล</figcaption></figure><figure><img src="fabimg/fabric_corn.jpg" alt="ลายทอผ้าข้าวโพด" loading="lazy"><figcaption>ผ้าข้าวโพด</figcaption></figure></div><p class="pair-line">ลายชัด · ยืดหยุ่นสูง · พิมพ์ทั้งตัว</p></div>
 <div class="card"><p class="pair-title">คอกลม + ไมโครเรียบ <span class="price">(ไม่บวกเพิ่ม)</span></p><div class="pair-imgs"><figure><img src="fabimg/p2_round_shirt.jpg" alt="เสื้อคอกลมทีมงาน" loading="lazy"><figcaption>คอกลม</figcaption></figure><figure><img src="fabimg/fabric_micro.jpg" alt="ลายทอผ้าไมโครเรียบ" loading="lazy"><figcaption>ไมโครเรียบ</figcaption></figure></div><p class="pair-line">แห้งไว · ไม่ยับ · คุ้มค่าใส่สบาย</p></div>
 <div class="card"><p class="pair-title">คอวี + เม็ดข้าวสาร <span class="price">(+10)</span></p><div class="pair-imgs"><figure><img src="fabimg/p3_v_shirt.jpg" alt="เสื้อคอวีสีขาวแดงน้ำเงิน" loading="lazy"><figcaption>คอวี</figcaption></figure><figure><img src="fabimg/fabric_rice.jpg" alt="ลายทอผ้าเม็ดข้าวสาร" loading="lazy"><figcaption>เม็ดข้าวสาร</figcaption></figure></div><p class="pair-line">ซับเหงื่อไว · ไม่อมเหงื่อ</p></div>
 <div class="card"><p class="pair-title">คอกลม + รังผึ้ง <span class="price">(+20)</span></p><div class="pair-imgs"><figure><img src="fabimg/p4_esport_shirt.jpg" alt="เสื้อทีมอีสปอร์ตสีน้ำเงิน" loading="lazy"><figcaption>อีสปอร์ต · วอลเลย์</figcaption></figure><figure><img src="fabimg/fabric_honey.jpg" alt="ลายทอหกเหลี่ยมผ้ารังผึ้ง" loading="lazy"><figcaption>รังผึ้ง</figcaption></figure></div><p class="pair-line">วอลเลย์ · อีสปอร์ต · เบา พรีเมี่ยม</p></div>
-<h2>Storyboard 19 ช็อต</h2><p class="sub">ไล่รูปจากบนลงล่าง = เวลาในคลิป</p><div class="grid2">
-<figure><img src="fabimg/s01.jpg" alt="ช็อต 1 คอลลาจเสื้อทีม" loading="lazy"><div class="shot-meta">ช็อต 1 · 0:00–0:07</div><div class="shot-cap">เปิด: ไม่ใช่แค่บอล</div></figure>
-<figure><img src="fabimg/s02.jpg" alt="ช็อต 2 ผ้า 4 ชนิดวางเทียบ" loading="lazy"><div class="shot-meta">ช็อต 2 · 0:07–0:11</div><div class="shot-cap">4 ผ้า วางเทียบกัน</div></figure>
-<figure><img src="fabimg/s03.jpg" alt="ช็อต 3 ผ้าเม็ดข้าวสารหมุนจีบ" loading="lazy"><div class="shot-meta">ช็อต 3 · 0:11–0:15</div><div class="shot-cap">บอล · บาส · ค่ายมวย</div></figure>
-<figure><img src="fabimg/s04.jpg" alt="ช็อต 4 ลายทอเม็ดข้าวสาร" loading="lazy"><div class="shot-meta">ช็อต 4 · 0:15–0:21</div><div class="shot-cap">เม็ดข้าวสาร ซับเหงื่อไว</div></figure>
-<figure><img src="fabimg/s05.jpg" alt="ช็อต 5 เสื้อคอวีและเสื้อทีม" loading="lazy"><div class="shot-meta">ช็อต 5 · 0:21–0:25</div><div class="shot-cap">คอวีคู่เม็ดข้าวสาร</div></figure>
-<figure><img src="fabimg/s06.jpg" alt="ช็อต 6 ผ้ารังผึ้งหมุนจีบ" loading="lazy"><div class="shot-meta">ช็อต 6 · 0:25–0:28</div><div class="shot-cap">วอลเลย์ · อีสปอร์ต รังผึ้ง</div></figure>
-<figure><img src="fabimg/s07.jpg" alt="ช็อต 7 ลายทอหกเหลี่ยมรังผึ้ง" loading="lazy"><div class="shot-meta">ช็อต 7 · 0:28–0:33</div><div class="shot-cap">รังผึ้ง เบา พรีเมี่ยม</div></figure>
-<figure><img src="fabimg/s08.jpg" alt="ช็อต 8 เสื้อทีมและโรงพิมพ์" loading="lazy"><div class="shot-meta">ช็อต 8 · 0:33–0:35</div><div class="shot-cap">B-roll โรงพิมพ์ เชื่อมช็อต</div></figure>
-<figure><img src="fabimg/s09.jpg" alt="ช็อต 9 ผ้าไมโครเรียบ" loading="lazy"><div class="shot-meta">ช็อต 9 · 0:35–0:39</div><div class="shot-cap">ตกปลา พิมพ์ได้หมด</div></figure>
-<figure><img src="fabimg/s10.jpg" alt="ช็อต 10 ลายทอไมโครเรียบ" loading="lazy"><div class="shot-meta">ช็อต 10 · 0:39–0:44</div><div class="shot-cap">ไมโครเรียบ ไม่บวกเพิ่ม</div></figure>
-<figure><img src="fabimg/s11.jpg" alt="ช็อต 11 เสื้อตกปลาและเสื้อทีม" loading="lazy"><div class="shot-meta">ช็อต 11 · 0:44–0:48</div><div class="shot-cap">เลือกคอได้ด้วย</div></figure>
-<figure><img src="fabimg/s12.jpg" alt="ช็อต 12 เสื้อโปโลยูนิฟอร์ม" loading="lazy"><div class="shot-meta">ช็อต 12 · 0:48–0:54</div><div class="shot-cap">ยูนิฟอร์ม โปโล · คอกลม</div></figure>
-<figure><img src="fabimg/s13.jpg" alt="ช็อต 13 ลายทอข้าวโพด" loading="lazy"><div class="shot-meta">ช็อต 13 · 0:54–0:58</div><div class="shot-cap">ข้าวโพด ลายชัด เงาเด่น</div></figure>
-<figure><img src="fabimg/s14.jpg" alt="ช็อต 14 เสื้อโปโลซูมปกคอ" loading="lazy"><div class="shot-meta">ช็อต 14 · 0:58–1:01</div><div class="shot-cap">โปโล พิมพ์ทั้งตัว</div></figure>
-<figure><img src="fabimg/s15.jpg" alt="ช็อต 15 เสื้อคอกลมทีมงาน" loading="lazy"><div class="shot-meta">ช็อต 15 · 1:01–1:05</div><div class="shot-cap">คอกลม ไมโครเรียบ</div></figure>
-<figure><img src="fabimg/s16.jpg" alt="ช็อต 16 เครื่องจักรในโรงงาน" loading="lazy"><div class="shot-meta">ช็อต 16 · 1:05–1:10</div><div class="shot-cap">โรงงาน ผลิตเอง</div></figure>
-<figure><img src="fabimg/s17.jpg" alt="ช็อต 17 สรุปผ้า 4 ชนิด" loading="lazy"><div class="shot-meta">ช็อต 17 · 1:10–1:19</div><div class="shot-cap">สรุป 4 คู่สั้นๆ</div></figure>
-<figure><img src="fabimg/s18.jpg" alt="ช็อต 18 หน้าจอแชต FILEAI" loading="lazy"><div class="shot-meta">ช็อต 18 · 1:19–1:27</div><div class="shot-cap">ทักแอดมิน ขอดูCatalog</div></figure>
-<figure><img src="fabimg/s19.jpg" alt="ช็อต 19 โลโก้ FILEAI จบคลิป" loading="lazy"><div class="shot-meta">ช็อต 19 · 1:27–1:29</div><div class="shot-cap">จบ โลโก้ FILEAI</div></figure>
-</div><h2>โรงงานผลิตเอง</h2><p class="sub">เลื่อนดูทีละขั้น →</p><div class="fac-row">
+<h2>โรงงานผลิตเอง</h2><p class="sub">เลื่อนดูทีละขั้น → · ภาพประกอบโปรดดู <a href="#shot-16"><b>ช็อต 16</b></a></p><div class="fac-row">
 <figure><img src="fabimg/fac_cut.jpg" alt="เครื่องตัดผ้าบนโต๊ะงาน" loading="lazy"><figcaption>ตัด</figcaption></figure>
 <figure><img src="fabimg/fac_print.jpg" alt="เครื่องพิมพ์ซับลิเมชั่น" loading="lazy"><figcaption>พิมพ์</figcaption></figure>
 <figure><img src="fabimg/fac_sew.jpg" alt="รายละเอียดตะเข็บปกเสื้อ" loading="lazy"><figcaption>เย็บ</figcaption></figure>
@@ -79,6 +359,7 @@ th{background:#f3efe2}
 <figure><img src="fabimg/coll09.jpg" alt="แบบที่ 9 กรม/ทอง" loading="lazy"><div class="coll-cap"><b>9 · กรม/ทอง</b><br>คอวีสาบปิด · เริ่ม 300</div></figure>
 <figure><img src="fabimg/coll10.jpg" alt="แบบที่ 10 แดง/ดำ" loading="lazy"><div class="coll-cap"><b>10 · แดง/ดำ</b><br>คอวีคางหมู · เริ่ม 300</div></figure>
 </div><details><summary>สำหรับอัดเสียง / ส่งผู้ตัด — บทพากย์เต็ม + ตารางเวลา (กดเปิด)</summary>
+<p><b>ที่มาของภาพรายช็อต:</b> ดู <a href="#shots">การ์ดภาพคู่บท 19 ช็อต + ส่วนควรถ่ายเพิ่มไหม</a> ด้านบนของหน้านี้ (รูปโชว์ในเว็บมาจากไฟล์จริงตาม caption ใต้รูปทุกใบ)</p>
 <p>บทพากย์รวม 1,158 ตัวอักษร ไม่รวมเว้นวรรค · 19 ช็อต · 0:00–1:29 · <code>audio_listened=false</code></p><table><tr><th>ช็อต</th><th>เวลา</th><th>บทพากย์</th></tr>
 <tr><td>1</td><td>0:00–0:07</td><td>หลายคนคิดว่า FILEAI ทำแค่เสื้อบอลครับ จริง ๆ เราทำเสื้อกีฬาพิมพ์ลายทุกชนิด รวมถึงอีสปอร์ต และทำยูนิฟอร์มด้วยครับ</td></tr>
 <tr><td>2</td><td>0:07–0:11</td><td>กีฬาแทบทุกชนิด รวมถึงอีสปอร์ต เลือกคอเสื้อกับผ้าเองได้อิสระครับ</td></tr>
